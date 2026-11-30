@@ -28,8 +28,8 @@ and here:  https://horizon-openagri.eu/external-sips/
 
 - [OpenAgri Prescription Map Editor (EDEN)](https://github.com/Eden-Library-AI/openagri_prescription_map_editor) - Creates, edits, and optimizes field-specific prescription maps for variable-rate applications.
 - [Visit Creation Algorithm](https://github.com/e-peltier18/Animal-visit-reporting/tree/main) - Transforms RFID animal detections into behavioural insights for herd and grazing management.
-- Colorado Potato Beetle Detection Engine - Detects Colorado potato beetles in field images to support timely interventions.
-- Visualisation Framework for Colorado Beetle detections - Presents beetle-detection results as interactive monitoring views for pest surveillance.
+- [Colorado Potato Beetle Detection](https://github.com/ilvo-openagri)  - This project provides software for capturing high-resolution drone images of potato fields and detecting Colorado potato beetles using YOLO. The collection includes trained models for beetle detection and potato plant segmentation, code for onboard image processing, and a CAD design for a drone-mounted Raspberry Pi enclosure. It also includes cloud services for storing images and flight records, with a web dashboard for exploring detection results.
+
 - [OpenAgri Smart Irrigation Controller](https://gitlab.pcss.pl/openagri/openagri-smartirrigationcontroller) - Combines real-time sensor data, automation, and remote monitoring for precision irrigation.
 - [Irrigation algorithms for potatoes and sugar beets](https://gitlab.pcss.pl/openagri/openagri-smartirrigationcontroller) - Models water demand and soil-moisture dynamics for crop-specific irrigation scheduling.
 - [Compost Reasoning Engine](https://github.com/fedjo/monicompost) - Analyses temperature, moisture, and oxygen data to recommend compost-management actions.
